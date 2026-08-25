@@ -16,8 +16,8 @@ Joel Gethin Lewis aka jgl aka cyber aka [Lucky Magician - via the Wu-Tang name g
 
 - How to you want people to address you? Joel, he/him
 - How are you feeling today? Excited!
-- What course are you doing at UAL? I'm the Course Leader on the Diploma in Apple Development at the Creative Computing Institute
-- Favourite song at the moment? [Joy Orbison - flight fm](https://joyorbison.ffm.to/flightfm)
-- Favourite book at the moment? [The Dawn of Everything: A New History of Humanity by David Graeber](https://davidgraeber.org/books/the-dawn-of-everything-a-new-history-of-humanity/)
+- Did you grow up in a city or a town or the country? Country.
+- Favourite song at the moment? [Daniel Avery - Infinite Future](https://www.youtube.com/watch?v=iS3pMT2FDzM)
+- Favourite book at the moment? [The Fourth Dimension by Rudy Rucker](https://www.rudyrucker.com/thefourthdimension/)
 - Favourite artist at the moment: [Agnes Martin](https://www.tate.org.uk/whats-on/tate-modern/agnes-martin)
 - Favourite thing to do at the moment: Play [Tears of the Kingdom](https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Tears_of_the_Kingdom)
