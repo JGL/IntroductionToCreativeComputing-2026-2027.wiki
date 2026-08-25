@@ -10,7 +10,7 @@ Welcome to the IntroductionToCreativeComputing-2026-2027 wiki!
 
 # Individuals:
 
-Here is a list of all the people that participated in this Unit:
+Here is a list of all the people that participated in this unit:
 
 Joel Gethin Lewis aka jgl aka cyber aka [Lucky Magician - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 
