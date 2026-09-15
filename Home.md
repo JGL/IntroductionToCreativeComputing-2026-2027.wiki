@@ -1,6 +1,6 @@
 Welcome to the IntroductionToCreativeComputing-2026-2027 wiki!
 
-# Tips on how to edit this and other wiki pages:
+Tips on how to edit this and other wiki pages:
 
 [A guide how to use GitHub wikis](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis).
 
