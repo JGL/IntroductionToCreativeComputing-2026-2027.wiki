@@ -6,9 +6,9 @@ Tips on how to edit this and other wiki pages:
 * [A guide how to use GitHub wikis](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis).
 
 Tips on how to make a Github Page:
-1 Sign up to GitHub (see above)
-2 Watch the playlist above, the final part is all about GitHub Pages
-3 Read the [official documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site) - don't forget you can always Slack Joel if you have questions!
+1. Sign up to GitHub (see above)
+2. Watch the playlist above, the final part is all about GitHub Pages
+3. Read the [official documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site) - don't forget you can always Slack Joel if you have questions!
 
 Other pages on this wiki:
 * [People on this course](People-on-this-course)
