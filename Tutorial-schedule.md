@@ -1,4 +1,4 @@
-##  Here is the schedule for the two days of remote Slack tutorials at the end of the Autumn term and the start of the Spring term:
+Here is the schedule for the two days of remote Slack tutorials at the end of the Autumn term and the start of the Spring term, see the [wiki homepage](Home) for more information about how to edit this page to book a slot.
 
 ### Tuesday 8th December 2026:
 * 0930-0955: Your name here
