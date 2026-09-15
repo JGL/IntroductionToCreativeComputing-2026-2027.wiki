@@ -8,5 +8,6 @@ Tips on how to edit this and other wiki pages:
 
 [An amazing playlist from Daniel Shiffman: "Git and GitHub for Poets"](https://www.youtube.com/playlist?list=PLRqwX-V7Uu6ZF9C0YMKuns9sLDzK6zoiV).
 
+Other pages on this wiki:
 * [People on this course](People-on-this-course)
 * [Tutorial schedule](Tutorial-schedule)
