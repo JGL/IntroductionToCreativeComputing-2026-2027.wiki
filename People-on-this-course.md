@@ -31,3 +31,14 @@ Manuel Ribero aka molten_slimer2007 aka cyber aka [Shriekin� Hunter - via the 
 - Favourite hobby at the moment: Colouring Mandalas
 - Favourite thing to do at the moment: Play [Brawl Stars](https://en.wikipedia.org/wiki/Brawl_Stars)
 - Favourite character at the moment: [Sirius](https://brawlstars.fandom.com/wiki/Sirius)
+
+Majeste A-E C Bahame aka thecrwnedone aka [Lucky Lover - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+- How do you want people to address you? Majeste, he/him
+- How are you feeling today? Motivated and driven!
+- Did you grow up in a city or a town or the country? Country/City.
+- Favourite song at the moment? I do not have a specific favourite song at the moment, but I listen to a lot of different genres and compilation playlists daily.
+- Favourite games at the moment? None currently, but I'm actively building out two original concepts: [SS] and [TF].
+- Favourite hobby at the moment: Worldbuilding and developing concepts
+- Favourite thing to do at the moment: Listen to music /  create and learn new things.
+- Favourite character at the moment: Kaneki Ken and Juuzou (Tokyo Ghoul) and Blaze Fujiwara (BeybladeX) and way more but have to keep it within the page.
+
