@@ -20,3 +20,14 @@ Joel Gethin Lewis aka jgl aka cyber aka [Lucky Magician - via the Wu-Tang name g
 - Favourite artist at the moment: [Agnes Martin](https://www.tate.org.uk/whats-on/tate-modern/agnes-martin)
 - Favourite thing to do at the moment: Play [Tears of the Kingdom](https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Tears_of_the_Kingdom)
 - What question should go here? The one that you'd like everyone to answer
+
+Manuel Ribero aka molten_slimer2007 aka cyber aka [Shriekin� Hunter - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+
+- How to you want people to address you? Manuel, he/him
+- How are you feeling today? Great!
+- Did you grow up in a city or a town or the country? Country.
+- Favourite song at the moment? [Never Ending Story - Limahl](https://youtu.be/RxJuIlbT740?si=k73ZDMM_Fs6BV18z)
+- Favourite games at the moment? [Brawl Stars](https://en.wikipedia.org/wiki/Brawl_Stars) & [Final Fantasy XIV](https://en.wikipedia.org/wiki/Final_Fantasy_XIV)
+- Favourite hobby at the moment: Colouring Mandalas
+- Favourite thing to do at the moment: Play [Brawl Stars](https://en.wikipedia.org/wiki/Brawl_Stars)
+- Favourite character at the moment: [Sirius](https://brawlstars.fandom.com/wiki/Sirius)
