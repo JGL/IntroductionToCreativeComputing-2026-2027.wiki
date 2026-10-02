@@ -21,7 +21,7 @@ Joel Gethin Lewis aka jgl aka cyber aka [Lucky Magician - via the Wu-Tang name g
 - Favourite thing to do at the moment: Play [Tears of the Kingdom](https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Tears_of_the_Kingdom)
 - What question should go here? The one that you'd like everyone to answer
 
-Manuel Ribero aka molten_slimer2007 aka cyber aka [Shriekin� Hunter - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+Manuel Ribero aka molten_slimer2007 aka [Shriekin� Hunter - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 
 - How to you want people to address you? Manuel, he/him
 - How are you feeling today? Great!
