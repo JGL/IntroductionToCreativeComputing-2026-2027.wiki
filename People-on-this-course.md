@@ -40,3 +40,13 @@ Manuel Ribero aka molten_slimer2007 aka [Shriekin� Hunter & Ruff Magician - vi
 - Favourite song at the moment? [Lemon - Kenshi Yonezu](https://www.youtube.com/watch?v=SX_ViT4Ra7k)
 - Favourite game at the moment? [Plants vs. Zombies 2](https://www.ea.com/games/plants-vs-zombies/plants-vs-zombies-2)
 - Favourite hobby at the moment: Working out and cooking.
+
+Majeste A-E C Bahame aka thecrwnedone aka [Lucky Lover - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+- How do you want people to address you? Majeste, he/him
+- How are you feeling today? Motivated and driven!
+- Did you grow up in a city or a town or the country? Country/City.
+- Favourite song at the moment? I do not have a specific favourite song at the moment, but I listen to a lot of different genres and compilation playlists daily.
+- Favourite games at the moment? None currently, but I'm actively building out two original concepts: [SS] and [TF].
+- Favourite hobby at the moment: Worldbuilding and developing concepts
+- Favourite thing to do at the moment: Listen to music /  create and learn new things.
+- Favourite character at the moment: Kaneki Ken and Juuzou (Tokyo Ghoul) and Blaze Fujiwara (BeybladeX)
