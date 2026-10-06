@@ -49,4 +49,4 @@ Majeste A-E C Bahame aka thecrwnedone aka [Lucky Lover - via the Wu-Tang name ge
 - Favourite games at the moment? None currently, but I'm actively building out two original concepts: [SS] and [TF].
 - Favourite hobby at the moment: Worldbuilding and developing concepts
 - Favourite thing to do at the moment: Listen to music /  create and learn new things.
-- Favourite character at the moment: Kaneki Ken and Juuzou (Tokyo Ghoul) and Blaze Fujiwara (BeybladeX)
+- Favourite character at the moment: Tobey Maguire Spiderman, Kaneki Ken and Juuzou (Tokyo Ghoul) and Blaze Fujiwara (BeybladeX) and way more but not enough to fit all here.
