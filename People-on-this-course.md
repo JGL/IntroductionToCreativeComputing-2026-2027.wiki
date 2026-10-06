@@ -32,6 +32,7 @@ Manuel Ribero aka molten_slimer2007 aka [Shriekin� Hunter & Ruff Magician - vi
 - Favourite thing to do at the moment: Play [Brawl Stars](https://en.wikipedia.org/wiki/Brawl_Stars) or watch anime like [My Hero Academia](https://es.wikipedia.org/wiki/My_Hero_Academia)
 - Favourite character at the moment: [Sirius](https://brawlstars.fandom.com/wiki/Sirius)
 
+|-|-|-|-|-|-|
 
 - How do you want people to address you? Hart
 - How are you feeling today? Great!
