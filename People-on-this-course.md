@@ -50,3 +50,30 @@ Majeste A-E C Bahame aka thecrwnedone aka [Lucky Lover - via the Wu-Tang name ge
 - Favourite hobby at the moment: Worldbuilding and developing concepts
 - Favourite thing to do at the moment: Listen to music /  create and learn new things.
 - Favourite character at the moment: Tobey Maguire Spiderman, Kaneki Ken and Juuzou (Tokyo Ghoul) and Blaze Fujiwara (BeybladeX) and way more but not enough to fit all here.
+
+------------------------------------------------------------------------------------------------
+
+How to you want people to address you? 
+My full name is Kevin Zhao (赵于翔), but I prefer to be called Kevin.
+
+How are you feeling today? 
+feeling well
+
+Did you grow up in a city or a town or the country? 
+I grew up in Milan, Italy.
+
+Favourite song at the moment? 
+I'm not sure, I accept most kinds of songs.
+
+Favourite game at the moment? 
+I am not sure of my favorite one, but personally pefer "monster catching and collecting" types, such as "pokemon" or "Monster Hunter Stories". 
+
+Favourite book at the moment? 
+I don't have a favorite one yet, but I enjoy long novels in the fantasy and mythology genres.
+
+Favourite artist at the moment: 
+I like Pablo Picasso's "Guernica", and Salvador Dalí's surrealism painting. 
+
+Favourite thing or hobbit to do at the moment: 
+Pencil sketching? or drawing? (quite a while ago)
+
