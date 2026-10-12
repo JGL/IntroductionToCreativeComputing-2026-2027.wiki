@@ -77,3 +77,26 @@ I like Pablo Picasso's "Guernica", and Salvador Dalí's surrealism painting.
 Favourite thing or hobbit to do at the moment: 
 Pencil sketching? or drawing? (quite a while ago)
 
+____________________________________________________________
+
+
+
+- How to you want people to address you?
+  My name is Howard C (he/him)
+
+- How are you feeling today?
+  Feeling good
+
+- Did you grow up in a city or a town or the country?
+  I’ve grown up in a town and then a city.
+
+- Favourite song at the moment? [Daniel Avery - Infinite Future](https://www.youtube.com/watch?v=iS3pMT2FDzM) thanks for lesson      
+                       
+- Favourite book at the moment? [The Fourth Dimension by Rudy Rucker](https://www.rudyrucker.com/thefourthdimension/) the little prince
+
+- Favourite artist at the moment: [Agnes Martin](https://www.tate.org.uk/whats-on/tate-modern/agnes-martin) Jiayue Li
+
+- Favourite thing to do at the moment: Play [Tears of the Kingdom (https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Tears_of_the_Kingdom) watch TV series 
+
+- What question should go here? The one that you'd like everyone to answer //
+
