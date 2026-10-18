@@ -66,7 +66,7 @@ Favourite song at the moment?
 I'm not sure, I accept most kinds of songs.
 
 Favourite game at the moment? 
-I am not sure of my favorite one, but personally pefer "monster catching and collecting" types, such as "pokemon" or "Monster Hunter Stories". 
+I am not sure of my favorite one, but personally pefer "monster catching and collecting" types, such as "Pokemon" or "Monster Hunter Stories". 
 
 Favourite book at the moment? 
 I don't have a favorite one yet, but I enjoy long novels in the fantasy and mythology genres.
