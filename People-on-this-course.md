@@ -12,14 +12,13 @@ Here is a list of all the people that participated in this course:
 
 Joel Gethin Lewis aka jgl aka cyber aka [Lucky Magician - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 
-- How to you want people to address you? Joel, he/him yitao zhang
-- How are you feeling today? Excited! serenity
-- Did you grow up in a city or a town or the country? Country. city China
-- Favourite song at the moment? [Daniel Avery - Infinite Future](https://www.youtube.com/watch?v=iS3pMT2FDzM) thanks for lesson                             
-- Favourite book at the moment? [The Fourth Dimension by Rudy Rucker](https://www.rudyrucker.com/thefourthdimension/) the little prince
-- Favourite artist at the moment: [Agnes Martin](https://www.tate.org.uk/whats-on/tate-modern/agnes-martin) Jiayue Li
-- Favourite thing to do at the moment: Play [Tears of the Kingdom (https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Tears_of_the_Kingdom) watch TV series 
-- What question should go here? The one that you'd like everyone to answer
+- How to you want people to address you? Joel, he/him
+- How are you feeling today? Excited!
+- Did you grow up in a city or a town or the country? Country
+- Favourite song at the moment? [Daniel Avery - Infinite Future](https://www.youtube.com/watch?v=iS3pMT2FDzM)                         
+- Favourite book at the moment? [The Fourth Dimension by Rudy Rucker](https://www.rudyrucker.com/thefourthdimension/) 
+- Favourite artist at the moment: [Agnes Martin](https://www.tate.org.uk/whats-on/tate-modern/agnes-martin)
+- Favourite thing to do at the moment: Play [Tears of the Kingdom (https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Tears_of_the_Kingdom)
 
 Manuel Ribero aka molten_slimer2007 aka [Shriekin� Hunter & Ruff Magician - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
 
@@ -100,7 +99,7 @@ ____________________________________________________________
 
 - What question should go here? The one that you'd like everyone to answer //
 
-Joel Gethin Lewis aka jgl aka cyber aka [Lucky Magician - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+Raha:
 
 - How to you want people to address you? Raha
 - How are you feeling today? OK, frustrated!
@@ -109,3 +108,14 @@ Joel Gethin Lewis aka jgl aka cyber aka [Lucky Magician - via the Wu-Tang name g
 - Favourite book at the moment? Flight to Arras
 - Favourite artist at the moment: Daniel Schiffman
 - Favourite thing to do at the moment: Learning how to use my computer
+
+Yitao
+
+- How to you want people to address you? Yitao Zhang
+- How are you feeling today? Excited! Serenity
+- Did you grow up in a city or a town or the country? Country. city China
+- Favourite song at the moment? thanks for lesson                             
+- Favourite book at the moment? the little prince
+- Favourite artist at the moment: Jiayue Li
+- Favourite thing to do at the moment: watch TV series 
+- What question should go here? The one that you'd like everyone to answer
