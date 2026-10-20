@@ -100,3 +100,12 @@ ____________________________________________________________
 
 - What question should go here? The one that you'd like everyone to answer //
 
+Joel Gethin Lewis aka jgl aka cyber aka [Lucky Magician - via the Wu-Tang name generator that Donald Glover used to get the Wu-Tang name of Childish Gambino](https://www.mess.be/inickgenwuname.php).
+
+- How to you want people to address you? Raha
+- How are you feeling today? OK, frustrated!
+- Did you grow up in a city or a town or the country? City
+- Favourite song at the moment? Bach!                          
+- Favourite book at the moment? Flight to Arras
+- Favourite artist at the moment: Daniel Schiffman
+- Favourite thing to do at the moment: Learning how to use my computer
