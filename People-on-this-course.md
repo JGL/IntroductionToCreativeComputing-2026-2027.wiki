@@ -119,3 +119,14 @@ Yitao
 - Favourite artist at the moment: Jiayue Li
 - Favourite thing to do at the moment: watch TV series 
 - What question should go here? The one that you'd like everyone to answer
+
+Berfin:
+
+- How to you want people to address you? Berfin, she/her
+- How are you feeling today? normal
+- Did you grow up in a city or a town or the country? city
+- Favourite song at the moment? (This isn't really a song, but an album) Deathconsciousness by Have a Nice Life or Stratosphere by Stratovarius
+- Favourite book at the moment? Tlon, Uqbar, Orbis Tertius by Jorge Luis Borges
+- Favourite artist at the moment: Hieronymus Bosch
+- Favourite things to: write, draw, play things like bloodborne/dark souls and story based games in general
+- ive been playing castlevania lately and ive been enjoying it alot
