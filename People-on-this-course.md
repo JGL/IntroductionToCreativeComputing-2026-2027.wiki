@@ -130,3 +130,12 @@ Berfin:
 - Favourite artist at the moment: Hieronymus Bosch
 - Favourite things to: write, draw, play things like bloodborne/dark souls and story based games in general
 - ive been playing castlevania lately and ive been enjoying it alot
+
+Imaan Saifi
+
+- How do you want people to address you? Imaan
+- How are you feeling today? Curious!
+- Did you grow up in a city or a town or the country? Harrow, north-west London
+- Favourite song at the moment? No Ordinary Love – Sade
+- Favourite hobby at the moment: Football
+- Favourite thing to do at the moment: Write / Journal
