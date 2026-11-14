@@ -25,7 +25,7 @@ Manuel Ribero aka molten_slimer2007 aka [Shriekin� Hunter & Ruff Magician - vi
 - How to you want people to address you? Manuel, he/him  
 - How are you feeling today? Great!
 - Did you grow up in a city or a town or the country? Country.
-- Favourite song at the moment? [Never Ending Story - Limahl](https://youtu.be/RxJuIlbT740?si=k73ZDMM_Fs6BV18z)
+- Favourite song at the moment? [Never Ending Story - Limahl](https://youtu.be/RxJuIlbT740?si=k73ZDMM_Fs6BV18z) & [Save Your Tears - The Weekend](https://www.youtube.com/watch?v=XXYlFuWEuKI)
 - Favourite games at the moment? [Brawl Stars](https://en.wikipedia.org/wiki/Brawl_Stars) & [Final Fantasy XIV](https://en.wikipedia.org/wiki/Final_Fantasy_XIV)
 - Favourite hobby at the moment: Colouring Mandalas
 - Favourite thing to do at the moment: Play [Brawl Stars](https://en.wikipedia.org/wiki/Brawl_Stars) or watch anime like [My Hero Academia](https://es.wikipedia.org/wiki/My_Hero_Academia)
