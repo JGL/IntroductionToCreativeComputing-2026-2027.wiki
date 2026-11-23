@@ -78,26 +78,21 @@ Pencil sketching? or drawing? (quite a while ago)
 
 ____________________________________________________________
 
-
-
-- How to you want people to address you?
+- How do you want people to address you?
   My name is Howard C (he/him)
 
 - How are you feeling today?
-  Feeling good
+  Great!
 
 - Did you grow up in a city or a town or the country?
-  I’ve grown up in a town and then a city.
+  I’ve grown up in a town first but then moved to a city.
 
-- Favourite song at the moment? [Daniel Avery - Infinite Future](https://www.youtube.com/watch?v=iS3pMT2FDzM) thanks for lesson      
-                       
-- Favourite book at the moment? [The Fourth Dimension by Rudy Rucker](https://www.rudyrucker.com/thefourthdimension/) the little prince
+- Favourite song at the moment:
+ No favourite song for now, but I’ve been getting into hyperpop more recently.
 
-- Favourite artist at the moment: [Agnes Martin](https://www.tate.org.uk/whats-on/tate-modern/agnes-martin) Jiayue Li
+- Favourite thing to do at the moment:
+  I like to explore and walk around places in London, especially places where I’ve never been to before. I also like reading and    practising digital art and gaming (which I can't do much of now because I don’t have a computer with me). Thinking about new ideas and concepts for games and other creative projects is also one of my favourite pastimes as well.
 
-- Favourite thing to do at the moment: Play [Tears of the Kingdom (https://en.wikipedia.org/wiki/The_Legend_of_Zelda%3A_Tears_of_the_Kingdom) watch TV series 
-
-- What question should go here? The one that you'd like everyone to answer //
 
 Raha:
 
