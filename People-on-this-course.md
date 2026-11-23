@@ -78,6 +78,8 @@ Pencil sketching? or drawing? (quite a while ago)
 
 ____________________________________________________________
 
+Howard:
+
 - How do you want people to address you?
   My name is Howard C (he/him)
 
@@ -90,7 +92,7 @@ ____________________________________________________________
 - Favourite song at the moment:
  No favourite song for now, but I’ve been getting into hyperpop more recently.
 
-- Favourite thing to do at the moment:
+- Favourite things to do at the moment:
   I like to explore and walk around places in London, especially places where I’ve never been to before. I also like reading and    practising digital art and gaming (which I can't do much of now because I don’t have a computer with me). Thinking about new ideas and concepts for games and other creative projects is also one of my favourite pastimes as well.
 
 
