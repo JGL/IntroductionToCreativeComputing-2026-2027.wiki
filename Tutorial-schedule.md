@@ -9,8 +9,7 @@ Here is the schedule for the two days of remote Slack tutorials at the end of th
 1. 1130-1155: Your name here and your Slack username
 1. 1200-1225: Sufang TAN，Slack name: Sufang TAN
 1. 1230-1255: Kevin Zhao, Slack name: Kevin
-1. 1300-1325: Your name here and your Slack username
-
+1. 1300-1325: Yitao Zhang, Slack name: Yitao Zhang 
 ### Tuesday 12th January 2027:
 1. 0900-0925: Your name here and your Slack username
 1. 0930-0955: Your name here and your Slack username
