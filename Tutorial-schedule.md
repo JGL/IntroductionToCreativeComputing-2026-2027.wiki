@@ -14,7 +14,7 @@ Here is the schedule for the two days of remote Slack tutorials at the end of th
 1. 0900-0925:  Majeste Bahame Slack name: Majeste Bahame
 1. 0930-0955: Shuming Zhang, Slack name: Shuming Zhang
 1. 1000-1025: Your name here and your Slack username
-1. 1030-1055: Your name here and your Slack username
+1. 1030-1055: Yitao Zhang, Slack name: Yitao Zhang
 1. 1100-1125: Kevin Zhao, Slack name: Kevin
 1. 1130-1155: Sufang TAN，Slack name: Sufang Tan
 1. 1200-1225: Raha Farahnaz, Slack username Raha Farahnaz
