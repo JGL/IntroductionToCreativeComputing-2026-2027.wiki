@@ -7,7 +7,7 @@ Here is the schedule for the two days of remote Slack tutorials at the end of th
 1. 1030-1055: Imaan Saifi, Slack name: Imaan Saifi
 1. 1100-1125: Raha Farahnaz , Raha Farahnaz 
 1. 1130-1155: Berfin Boz, Slack name: berfin
-1. 1200-1225: Sufang TAN，Slack name: Sufang TAN
+1. 1200-1225: Sufang TAN，Slack name: Sufang Tan
 1. 1230-1255: Kevin Zhao, Slack name: Kevin
 1. 1300-1325: Yitao Zhang, Slack name: Yitao Zhang 
 ### Tuesday 12th January 2027:
@@ -16,7 +16,7 @@ Here is the schedule for the two days of remote Slack tutorials at the end of th
 1. 1000-1025: Your name here and your Slack username
 1. 1030-1055: Your name here and your Slack username
 1. 1100-1125: Kevin Zhao, Slack name: Kevin
-1. 1130-1155: Sufang TAN，Slack name: Sufang TAN
+1. 1130-1155: Sufang TAN，Slack name: Sufang Tan
 1. 1200-1225: Raha Farahnaz, Slack username Raha Farahnaz
 1. 1230-1255: Berfin Boz, Slack name: berfin
 1. 1300-1325: Manuel Ribero, Slack name: Manuel Ribero
